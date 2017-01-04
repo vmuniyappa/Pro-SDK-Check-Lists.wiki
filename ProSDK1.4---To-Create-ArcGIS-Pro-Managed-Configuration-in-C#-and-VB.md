@@ -25,7 +25,7 @@ _Note: Please refer to checklist #22825 on how to install the Pro SDK._
 1.  Reset the .NET Framework version in the drop down to ".NET Framework 4.6.1".
 
 
-![](Capture.PNG)
+![](Images/Capture.PNG)
 
 
 
